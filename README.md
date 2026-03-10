@@ -66,8 +66,17 @@ src/main/resources/hibernate.cfg.xml
 
 1.Exécuter la classe MachineServiceTest :
 
-[Machineservicetest(1).mp4](../../Videos/Machineservicetest%281%29.mp4)
 ---
+
+
+
+
+
+
+https://github.com/user-attachments/assets/c0af48ab-9a20-492c-bdfa-6db5def852b5
+
+
+
 2.éxecuter la classe SalleServiceTest:
 
-[Salleservicetest Tp4.mp4](../../Videos/Salleservicetest%20Tp4.mp4)
+https://github.com/user-attachments/assets/05c42530-1a06-4ce0-a33b-388708e942be
